@@ -1,0 +1,5 @@
+:深夜;
+changeBg: 选择背景图片;
+changeFigure:die.png;
+:你半夜被肥酱分尸了.......游戏结束;
+end;

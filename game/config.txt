@@ -1,0 +1,10 @@
+Game_name:illusory Love;
+Game_key:d04d4112630509;
+Title_img:begin.jpg;
+Title_bgm:s_Title.mp3;
+Textbox_theme:imss;
+Description:所有的相遇都是命中注定吗？;
+Game_Logo:start.jpg;
+Package_name:illusory Love;
+Default_Language:;
+Show_panic:false;

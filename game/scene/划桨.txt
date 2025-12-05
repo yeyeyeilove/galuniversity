@@ -1,0 +1,18 @@
+
+:湖岸边;
+changeBg:jiang.jpg;
+{name}:肥酱你衣服换好了吗？;
+肥酱 :好了！就等了这就来！;
+changeFigure:liang.png -transform={"position":{"x":-50},"scale":{"x":1.5,"y":1.5}};
+{name}:（好可爱....糟糕这种奇怪的感觉是怎么回事？）（摇头清醒）;
+那我们开始吧！;
+changeFigure:none;
+:一段漫长的教学之后.......;
+肥酱:哇.....{name}快看，从这个角度看夕阳，海面都是金色的诶！;
+changeFigure:shuang.png -transform={"position":{"y":-150}};
+{name}:真美啊.....;
+用力划桨的，船前进的时候，感觉烦恼都被推开了。;
+肥酱:嗯......好像心里堵着的东西，也一点点化开了。谢谢你带我来这里。;
+{name}:下次我们再一起来吧！;
+肥酱:好！;
+changeScene:真相与诀别.txt;

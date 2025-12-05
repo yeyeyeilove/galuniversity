@@ -1,0 +1,18 @@
+
+changeBg:tt.jpg;
+changeFigure:girl2.png;
+{name}:开什么玩笑，分别什么的我才不要！！！;
+我认识的肥酱，是会为了掉在地上的焖子伤心，但也会因为鼓励就拼命坚持运动三个月的人！|;
+什么神的人的，我不懂，我爱上的，就是眼前就是眼前完整的你！;
+如果你要收集焖子，那我就在你身边，做你永远的，独一无二的“焖子”！;
+肥酱:（光芒剧烈震动，眼泪滑落）你.....你这个笨蛋......！;
+changeFigure:none;
+:周围强光消失，世界仿佛按下了暂停。;
+intro:..... -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+changeBg:sleep.jpg;
+changeFigure:1111.png;
+肥酱:我拒绝了胃袋界的召唤，过不来多久就有胃袋使者来缉拿我回去......;
+{name}:那又如何！没有什么是我们不能一起面对的！;
+肥酱:嗯！;
+intro:未完待续....... -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+end;

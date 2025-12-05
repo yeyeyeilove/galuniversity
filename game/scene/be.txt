@@ -1,0 +1,15 @@
+
+changeBg:tt.jpg;
+changeFigure:girl2.png;
+{name}:（挤出一个微笑）;
+是吗......那，祝你一路顺风。回到你的世界.....要幸福啊。;
+肥酱:谢谢你....和你在一起的这段日子....是我最幸福的时光，永别了...;
+changeFigure:none;
+pixiPerform:cherryBlossoms;
+changeBg:sleep.jpg;
+pixiInit;
+{name}:（你独自站在空荡的宿舍）一切.....都是梦吗？;
+（你摸了摸口袋，掏出用纸巾包裹着的半块焖子。）;
+如果....我选择挽留...结局会不会不一样？;
+intro:结局：被遗忘的时光，与仅存的证明...... -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+end;
